@@ -198,7 +198,6 @@ Options:
 - PDF/DOCX export
 - Authentication + user workspace
 - Multiple saved projects
-- Dark mode
 - Rich-text editor
 - Multi-model support (OpenAI / Gemini / Groq selectable)
 
@@ -214,13 +213,4 @@ MIT License
 
 If you find this project useful, consider starring the repo. It helps visibility and credibility.
 
----
 
-### Want me to:
-
-✅ Add badges (build passing, tech badges)?
-✅ Add a GIF hero animation?
-✅ Create a polished banner image for the top?
-✅ Add API documentation section?
-
-Just tell me — **“upgrade again”** or say what you want!
