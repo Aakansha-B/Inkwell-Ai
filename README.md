@@ -17,11 +17,7 @@ Includes:
 
 # **Inkwell AI – Intelligent Content Drafting Engine**
 
-_A modern AI system for generating structured, high-quality written content._
-
-<p align="center">
-  <img src="docs/banner.png" alt="Inkwell AI Banner" width="780"/>
-</p>
+_A modern AI system for generating structured, high-quality written content.
 
 Inkwell AI is a full-stack application that transforms any topic into a polished written draft — including stories, speeches, blog articles, overviews, and marketing copy.
 The system integrates a **FastAPI backend**, a **responsive React UI**, **MongoDB** for persistence, and **Groq LLMs** for content generation.
